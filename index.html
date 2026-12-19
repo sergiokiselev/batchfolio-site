@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BatchFolio — Offline Batch Document Scanner &amp; Searchable PDF</title>
+  <style>
+    :root {
+      --bg: #eff4fb;
+      --surface: #ffffff;
+      --ink: #131a26;
+      --muted: #526075;
+      --accent: #005fc7;
+      --border: #dce5f2;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 10px 30px rgba(19, 26, 38, 0.05);
+    }
+    h1 { margin-top: 0; font-size: 2rem; letter-spacing: -0.02em; }
+    h2 { margin-top: 28px; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 122, 255, 0.1);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    footer {
+      margin-top: 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <div class="badge">100% On-Device · iOS &amp; iPadOS</div>
+      <h1>BatchFolio</h1>
+      <p>
+        Turn 100–300+ scanned pages and PDF folders into verified, searchable PDFs directly on your iPhone or iPad — completely offline, with per-page checkpoints and automatic quality detection.
+      </p>
+
+      <h2>Key Features</h2>
+      <ul>
+        <li><strong>Checkpoint-safe offline OCR:</strong> Progress saves after every page using Apple Vision. Interruptions never lose completed pages.</li>
+        <li><strong>Smart defect detection:</strong> Automatically flags blurry, blank, or low-confidence pages so you only rescan what failed.</li>
+        <li><strong>Natural page ordering:</strong> Keeps <code>page_10</code> after <code>page_9</code>, with drag-and-drop and jump-to-position tools.</li>
+        <li><strong>Searchable PDF &amp; archival export:</strong> Export Standard or High Quality PDFs, password-protected PDFs, plain text, and issue reports.</li>
+      </ul>
+
+      <h2>Support &amp; Contact</h2>
+      <p>
+        <a href="https://github.com/sergiokiselev/batchfolio-site/issues/new">Contact BatchFolio support on GitHub</a>
+        for help with scanning, export, or privacy. Include your device model, iOS version, and the steps that led to the problem.
+        Reports are public. Do not attach scans, personal information, or payment details.
+      </p>
+      <p>
+        To restore Pro, open BatchFolio and tap <strong>Settings → Restore Purchases</strong> with the Apple Account used to buy Pro.
+        For billing questions or refunds, <a href="https://support.apple.com/billing">contact Apple</a>.
+      </p>
+
+      <footer>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple Standard EULA)</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
